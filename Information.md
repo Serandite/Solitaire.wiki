@@ -1,5 +1,5 @@
 ### Model
-
+* [Erika Archer] 
 ### Animation
 
 
