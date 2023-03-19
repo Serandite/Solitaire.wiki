@@ -1,5 +1,5 @@
-### Model
-* [Erika Archer] 
-### Animation
+### Explanation
+* How to use the animation layer system 
+
 
 
