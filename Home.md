@@ -1,1 +1,1 @@
-Welcome to the 3D-UnityEngine wiki!
+This is a project dealing with content related to Unity 3D.
