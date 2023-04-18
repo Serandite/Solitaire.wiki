@@ -17,8 +17,7 @@
 * [NavMesh Agent Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11036450/NavMesh.Agent.Example.pptx)
 
 ### Texture
-* [Uploading AnimationClip.zip…]()
-
+* [AnimationClip.zip](https://github.com/Unity2033/3D-UnityEngine/files/11258276/AnimationClip.zip)
 
 ### Video Player
 * [Mouse Function.zip](https://github.com/Unity2033/3D-UnityEngine/files/11036537/Mouse.Function.zip)
