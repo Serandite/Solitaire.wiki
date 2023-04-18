@@ -18,6 +18,9 @@
 
 ### Texture
 * [AnimationClip.zip](https://github.com/Unity2033/3D-UnityEngine/files/11258276/AnimationClip.zip)
+* [Instantiate & Destroy.zip](https://github.com/Unity2033/3D-UnityEngine/files/11258391/Instantiate.Destroy.zip)
+
+
 
 ### Video Player
 * [Mouse Function.zip](https://github.com/Unity2033/3D-UnityEngine/files/11036537/Mouse.Function.zip)
