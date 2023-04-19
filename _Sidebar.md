@@ -20,6 +20,8 @@
 ### Texture
 * [AnimationClip.zip](https://github.com/Unity2033/3D-UnityEngine/files/11258276/AnimationClip.zip)
 * [Instantiate & Destroy.zip](https://github.com/Unity2033/3D-UnityEngine/files/11258391/Instantiate.Destroy.zip)
+* [Light.zip](https://github.com/Unity2033/3D-UnityEngine/files/11269386/Light.zip)
+
 
 
 ### Video Player
