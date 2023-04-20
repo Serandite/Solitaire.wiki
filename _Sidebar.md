@@ -14,8 +14,7 @@
 * [Animation Retargeting Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11036425/Animation.Retargeting.Example.pptx)
 * [Light Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11011240/Light.Example.pptx)
 * [Mouse Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11036465/Mouse.Example.pptx)
-* [NavMesh Agent Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11036450/NavMesh.Agent.Example.pptx)
-* [Instatiate and Destroy Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11258673/Instatiate.and.Destroy.Example.pptx)
+* [Instatiate and Destroy Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11280449/Instatiate.and.Destroy.Example.pptx)
 
 ### Texture
 * [AnimationClip.zip](https://github.com/Unity2033/3D-UnityEngine/files/11258276/AnimationClip.zip)
