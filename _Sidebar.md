@@ -8,8 +8,6 @@
 * [Mouse Function.zip](https://github.com/Unity2033/3D-UnityEngine/files/11340905/Mouse.Function.zip)
 * [Rotation.zip](https://github.com/Unity2033/3D-UnityEngine/files/11350285/Rotation.zip)
 * [Physics.zip](https://github.com/Unity2033/3D-UnityEngine/files/11380368/Physics.zip)
-* [Resource.zip](https://github.com/Unity2033/3D-UnityEngine/files/11449816/Resource.zip)
-
 
 ### Power Point
 * [Animation Clip Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11258272/Animation.Clip.Example.pptx)
