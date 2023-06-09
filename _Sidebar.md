@@ -7,13 +7,7 @@
 * [Mouse Function.zip](https://github.com/Unity2033/3D-UnityEngine/files/11340905/Mouse.Function.zip)
 * [Rotation.zip](https://github.com/Unity2033/3D-UnityEngine/files/11350285/Rotation.zip)
 * [Physics.zip](https://github.com/Unity2033/3D-UnityEngine/files/11380368/Physics.zip)
-* [Animation Retargeting.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707177/Animation.Retargeting.zip)
-
-### Character Model
-* [Erika Archer.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707232/Erika.Archer.zip)
-* [Skeleton.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707233/Skeleton.zip)
-* [Ely By K.Atienza.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707235/Ely.By.K.Atienza.zip)
-
+* [Animation Retargeting.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707274/Animation.Retargeting.zip)
 
 ### Power Point
 * [Animation Clip Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11258272/Animation.Clip.Example.pptx)
