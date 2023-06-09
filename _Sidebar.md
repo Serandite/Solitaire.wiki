@@ -10,8 +10,10 @@
 * [Animation Retargeting.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707177/Animation.Retargeting.zip)
 
 ### Character Model
-* [Ely By K.Atienza.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707152/Ely.By.K.Atienza.zip)
-* [Skeleton.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707163/Skeleton.zip)
+* [Erika Archer.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707232/Erika.Archer.zip)
+* [Skeleton.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707233/Skeleton.zip)
+* [Ely By K.Atienza.zip](https://github.com/Unity2033/3D-UnityEngine/files/11707235/Ely.By.K.Atienza.zip)
+
 
 ### Power Point
 * [Animation Clip Example.pptx](https://github.com/Unity2033/3D-UnityEngine/files/11258272/Animation.Clip.Example.pptx)
